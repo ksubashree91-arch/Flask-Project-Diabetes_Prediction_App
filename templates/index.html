@@ -1,0 +1,26 @@
+<!-- templates/index.html -->
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Diabetes Prediction</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 40px; }
+    input, label { display:block; margin:8px 0; }
+  </style>
+</head>
+<body>
+  <h1>Diabetes Prediction</h1>
+  <form action="/predict" method="post">
+    <label>Pregnancies: <input name="Pregnancies" type="number" step="1" required></label>
+    <label>Glucose: <input name="Glucose" type="number" step="any" required></label>
+    <label>BloodPressure: <input name="BloodPressure" type="number" step="any" required></label>
+    <label>SkinThickness: <input name="SkinThickness" type="number" step="any"></label>
+    <label>Insulin: <input name="Insulin" type="number" step="any"></label>
+    <label>BMI: <input name="BMI" type="number" step="any" required></label>
+    <label>DiabetesPedigreeFunction: <input name="DiabetesPedigreeFunction" type="number" step="any" required></label>
+    <label>Age: <input name="Age" type="number" step="1" required></label>
+    <button type="submit">Predict</button>
+  </form>
+</body>
+</html>
